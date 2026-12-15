@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.achfikrihidytllh.my.id/$1",
+      "permanent": true
+    }
+  ]
+}
